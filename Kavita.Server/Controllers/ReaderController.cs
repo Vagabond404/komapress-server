@@ -89,7 +89,7 @@ public class ReaderController(ICacheService cacheService,
     [ChapterAccess]
     [SkipDeviceTracking]
     [HttpGet("image")]
-    public async Task<ActionResult> GetImage(int chapterId, int page, string apiKey, bool extractPdf = false)
+    public async Task<ActionResult> GetImage(int chapterId, int page, string? apiKey = null, bool extractPdf = false)
     {
         var ct = HttpContext.RequestAborted;
         if (page < 0) page = 0;
