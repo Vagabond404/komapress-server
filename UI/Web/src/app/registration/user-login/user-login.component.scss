@@ -11,19 +11,19 @@ a {
 }
 
 .custom-input {
-    background-color: #343A40 !important;
-    color: #fff !important;
-    border-color: var(--login-input-border-color);
+    background-color: #FAF8F4 !important;
+    color: #141413 !important;
+    border: 1px solid #141413 !important;
     font-family: var(--login-input-font-family);
 
     &:focus {
-        border-color: var(--login-input-border-color-focus);
-        box-shadow: var(--login-input-box-shadow-focus);
+        border-color: #141413 !important;
+        box-shadow: 0 0 0 2px rgba(20, 20, 19, 0.15) !important;
     }
 
     &::placeholder {
-        opacity: var(--login-input-placeholder-opacity);
-        color: var(--login-input-placeholder-color);
+        opacity: 0.65;
+        color: #5A5853 !important;
         font-family: var(--login-input-font-family);
       }
 }

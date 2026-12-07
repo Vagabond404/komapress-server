@@ -157,7 +157,23 @@ body {
   transition-duration: 0.01ms !important;
 }
 
-// Kavita+ audit side-drawer width
-.kplus-offcanvas {
-  --bs-offcanvas-width: 28rem;
+// KomaPress E-Ink Paper Global Theme
+@import "assets/komapress-eink.css";
+
+:root, body, body[theme="dark"], body[theme="light"] {
+  --primary-color: #141413 !important;
+  --primary-color-darker-shade: #000000 !important;
+  --body-text-color: #141413 !important;
+  --theme-color: #F9F8F5 !important;
+}
+
+body {
+  background-color: #F9F8F5 !important;
+  color: #141413 !important;
+}
+
+.sign-in .btn-outline-primary {
+  background-color: #141413 !important;
+  color: #FAF8F4 !important;
+  border-color: #141413 !important;
 }
