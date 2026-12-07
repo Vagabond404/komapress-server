@@ -22,6 +22,13 @@
 </head>
 <body class="mat-typography default" theme="light">
   <app-root></app-root>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+      });
+    }
+  </script>
   <noscript>Please enable JavaScript to continue using KomaPress.</noscript>
 </body>
 </html>

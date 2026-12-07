@@ -11,6 +11,7 @@ COPY . .
 RUN rm -rf Kavita.Server/wwwroot && mkdir -p Kavita.Server/wwwroot
 COPY --from=ui-build /src/UI/Web/dist/ /tmp/ui-dist/
 RUN if [ -d /tmp/ui-dist/browser ]; then cp -r /tmp/ui-dist/browser/* Kavita.Server/wwwroot/; else cp -r /tmp/ui-dist/* Kavita.Server/wwwroot/; fi && rm -rf /tmp/ui-dist
+COPY UI/Web/src/sw.js Kavita.Server/wwwroot/sw.js
 RUN dotnet publish Kavita.Server/Kavita.Server.csproj -c Release -r linux-x64 --no-self-contained -o /app/publish
 
 FROM mcr.microsoft.com/dotnet/aspnet:10.0
@@ -21,7 +22,7 @@ RUN apt-get update \
 
 WORKDIR /kavita
 COPY --from=api-build /app/publish/ /kavita/
-RUN ln -sf /kavita/Kavita.Server /kavita/Kavita
+RUN printf '#!/bin/sh\nexec /kavita/Kavita.Server "$@"\n' > /kavita/Kavita && chmod +x /kavita/Kavita
 COPY Kavita.Server/config/appsettings.json /tmp/config/appsettings.json
 COPY entrypoint.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh
