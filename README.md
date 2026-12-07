@@ -2,15 +2,19 @@
 
 **E-Ink Paper Manga, Comic & Book Server + Progressive Web App (PWA)** — built on top of Kavita's core media engine with an integrated Carta E-Ink Paper UI, custom KomaPress API endpoints, and installable PC/Desktop PWA support.
 
-## Screenshots (Web PWA)
+## Screenshots (Desktop / Web PWA)
 
-| Home Dashboard | Series Detail |
+| Login Screen | Home Dashboard |
 | :---: | :---: |
-| ![Home](screenshots/web_home.png) | ![Series](screenshots/web_series.png) |
+| <img src="screenshots/pc_login.jpg" width="420" alt="PC Login" /> | <img src="screenshots/pc_home.jpg" width="420" alt="PC Home" /> |
 
-| Login Screen | Theme Settings |
+| All Series Library | Browse People |
 | :---: | :---: |
-| ![Login](screenshots/web_login.png) | ![Settings](screenshots/web_settings.png) |
+| <img src="screenshots/pc_series.jpg" width="420" alt="PC All Series" /> | <img src="screenshots/pc_people.jpg" width="420" alt="PC Browse People" /> |
+
+| Web Reader |
+| :---: |
+| <img src="screenshots/pc_reader.jpg" width="600" alt="PC Web Reader" /> |
 
 ## Features
 - **Built-in E-Ink Paper UI** — Default Carta off-white (`#F9F8F5`) stylesheet served natively with zero external CSS injection required.
